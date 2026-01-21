@@ -1,0 +1,18 @@
+{
+  "Group": "ttmpt",
+  "Name": "Twerk It Grow",
+  "Version": "0.1.0",
+  "Description": "Spam crouch near crops and saplings to grow them faster!",
+  "Authors": [
+    {
+      "Name": "ttmpt",
+      "Email": "ttmpt@gmx.net"
+    }
+  ],
+  "Main": "net.ttmpt.TwerkItGrow",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false
+}
